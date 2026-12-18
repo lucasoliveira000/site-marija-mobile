@@ -130,7 +130,13 @@ h1 em, .section-heading em { color: var(--bordo); }
 .whatsapp-band p { margin: 5px 0 10px; color: #f2dfd2; }
 .site-footer { background: var(--bordo-escuro); color: #fff4e8; padding: 34px 0 20px; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 22px; }
-.footer-logo { width: 150px; max-height: 65px; object-fit: contain; }
+
+.footer-logo { 
+  width: 150px; 
+  max-height: 65px; 
+  object-fit: contain; 
+}
+
 .footer-nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: .88rem; }
 .copyright { text-align: center; color: #d9c2b3; font-size: .78rem; border-top: 1px solid rgba(255,255,255,.15); padding-top: 16px; margin-top: 24px; }
 .page-intro { padding: 38px 0 22px; }
