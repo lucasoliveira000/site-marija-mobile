@@ -1,0 +1,30 @@
+MARIJA VARIEDADES — SITE ESTÁTICO
+
+ESTRUTURA
+- index.html: página inicial
+- perfumes.html, hidratantes.html, body-splash.html, desodorantes.html, presentes.html, beleza.html: páginas das seções
+- css/style.css: estilos e responsividade
+- js/contato.js: único JavaScript do projeto; configura os links do WhatsApp
+- imagens/: coloque aqui a logo, banner, ícones e fotos dos produtos
+
+CONFIGURAR WHATSAPP
+Abra js/contato.js e altere:
+const WHATSAPP_NUMBER = "55DDDNÚMERO";
+Use somente números, no formato país + DDD + telefone. Exemplo fictício: 5511999999999.
+Não inclua +, espaços, parênteses ou traços.
+
+IMAGENS A SUBSTITUIR
+- imagens/logo-marija.png
+- imagens/banner-inicial.png
+- imagens/icone-perfumes.png, icone-hidratantes.png, icone-body-splash.png,
+  icone-desodorantes.png, icone-presentes.png, icone-beleza.png
+- imagens/produtos/produto-destaque-1.png e produto-destaque-2.png
+- imagens/produtos/perfumes-produto-1.png etc.
+Os caminhos são exemplos. Se usar nomes diferentes, atualize o atributo src da tag img.
+
+COMO TESTAR
+Abra index.html no navegador. Para publicar, envie todos os arquivos mantendo a estrutura de pastas para sua hospedagem ou GitHub Pages.
+
+OBSERVAÇÃO
+O menu usa links HTML normais. Em telas pequenas, os links principais continuam disponíveis; não há menu hambúrguer interativo porque isso exigiria JavaScript ou uma solução CSS-only específica.
+Os botões de consulta usam links WhatsApp configurados pelo arquivo contato.js.
