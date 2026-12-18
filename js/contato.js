@@ -3,7 +3,7 @@
   Use apenas números, com código do país e DDD.
   Exemplo de formato: 55 + DDD + número.
 */
-const WHATSAPP_NUMBER = "85992194405";
+const WHATSAPP_NUMBER = "5585992194405";
 
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-whatsapp]").forEach((link) => {
