@@ -148,6 +148,7 @@ h1 em, .section-heading em { color: var(--bordo); }
   .brand img {
      width: 170px; max-height: 70px;
      padding-left: 0px;
+     padding-right: 100px;
    }
   .menu-toggle { display: inline-block; color: white; font-size: 1.6rem; }
   .main-nav { gap: 13px; font-size: .82rem; }
