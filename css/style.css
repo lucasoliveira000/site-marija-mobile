@@ -148,11 +148,11 @@ h1 em, .section-heading em { color: var(--bordo); }
   .brand img {
      width: 170px; max-height: 70px;
      padding-left: 0px;
-     padding-right: 50px;
+     padding-right: 30px;
    }
 
   .brand span{
-     padding-right: 50px;
+     padding-right: 150px;
      text-align: left;
   }
 
