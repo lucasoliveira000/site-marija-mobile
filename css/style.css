@@ -143,7 +143,7 @@ h1 em, .section-heading em { color: var(--bordo); }
 .empty-note { background: #fffaf2; border: 1px dashed var(--dourado); padding: 18px; border-radius: 12px; color: var(--muted); }
 @media (max-width: 700px) {
   .container { width: min(100% - 30px, 560px); }
-  .topbar { font-size: .68rem; }
+  .topbar { font-size: .80rem; }
   .header-inner { min-height: 78px; }
   .brand img {
      width: 170px; max-height: 70px;
